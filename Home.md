@@ -7,9 +7,10 @@ QAwAT uses a workflow authoring tool for constructing geoprocessing workflows co
 
 This repository contains the code for a tool to create compose workflows comprised of Web Processing Services, as might be found in the [QA_wps_processes](https://github.com/cobweb-eu/QA_wps_processes/) repository. The tool may also be used to execute standard WPS algorithms. [52NorthWPS](http://52north.org/communities/geoprocessing/wps/) Java, 52NorthWPS4R and [GeoServer WPS](http://geoserver.org/) implementations have been tested.
 
-The tool is based on a modified client of the JBOSS jBPM framework. The tool can be used to author BPMN documents using an Eclipse plugin or within a web-based envrionment. The BPMN documents define a workflow which is executed by the jBPM engine. 
+The tool is based on a modified client of the JBOSS jBPM framework. The tool can be used to author BPMN documents using an Eclipse plugin or within a web-based environment. The BPMN documents define a workflow which is executed by the jBPM engine. 
 
-[![Demo Workflow Japanese Knotweed](https://drive.google.com/file/d/0B5aI-FR6zYtvUWtEcW9VdzJqWXc/view?usp=sharing)](https://drive.google.com/file/d/0B5aI-FR6zYtvaTVsalRuekpieEE/view?usp=sharing)
+![QAwAT for the JKW study](https://drive.google.com/file/d/0B5aI-FR6zYtvUWtEcW9VdzJqWXc/view?usp=sharing)
+![Demo Workflow Japanese Knotweed](https://drive.google.com/file/d/0B5aI-FR6zYtvaTVsalRuekpieEE/view?usp=sharing)
 
 ## Credits
 
